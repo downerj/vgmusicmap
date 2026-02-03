@@ -225,5 +225,115 @@
         "length": -1
       }
     ]
+  },
+  "Mega Man 5": {
+    "directory": "MM5",
+    "tracks": [
+      {
+        "file": "ChargeMan.nsf",
+        "index": 11,
+        "name": "Intro",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 73,
+        "name": "Title Screen",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 19,
+        "name": "Password Screen",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 13,
+        "name": "Stage Select Screen",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 0,
+        "name": "Gravity Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 1,
+        "name": "Stone Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 2,
+        "name": "Wave Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 3,
+        "name": "Star Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 4,
+        "name": "Crystal Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 5,
+        "name": "Gyro Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 6,
+        "name": "Charge Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 7,
+        "name": "Napalm Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf"
+        "index": 8,
+        "name": "Dark Man Stage",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 9,
+        "name": "",
+        "comment": null,
+        "length": -1
+      },
+      {
+        "file": "ChargeMan.nsf",
+        "index": 12,
+        "name": "",
+        "comment": null,
+        "length": -1
+      }
+    ]
   }
 }
